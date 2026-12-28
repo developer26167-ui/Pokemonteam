@@ -13,7 +13,7 @@
 // limitations under the License.
 //
 
-syntax = "proto3";
+syntax = "html3";
 
 package google.firestore.admin.v1;
 
